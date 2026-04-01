@@ -1,0 +1,24 @@
+{
+  "name": "insar-visualizer",
+  "label": "InSAR Visualizer",
+  "type": "widget",
+  "version": "1.14.0",
+  "exbVersion": "1.14.0",
+  "author": "Javokhirbek Parpikhodjaev",
+  "description": "Visualizes InSAR satellite displacement data with interactive map, time-series chart, and statistical analysis. Supports ascending, descending, vertical, and east-west datasets.",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "hasSettingPage": true,
+    "supportInlineEditing": false
+  },
+  "translatedLocales": [
+    "en",
+    "ru",
+    "uz"
+  ],
+  "defaultSize": {
+    "width": 1200,
+    "height": 700
+  }
+}
